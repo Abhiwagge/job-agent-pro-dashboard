@@ -70,6 +70,13 @@ def build_state() -> dict:
     except Exception:
         jobs_by_platform, jobs_by_status = {}, {}
 
+    # The store's average can be empty while nothing is applied; the honest
+    # number is the mean of the scores the agent actually gave.
+    scored = [float(j["score"]) for j in jobs
+              if isinstance(j.get("score"), (int, float))]
+    if scored and not counts.get("avg_score"):
+        counts["avg_score"] = sum(scored) / len(scored)
+
     picks_image = picks_text = 0
     try:
         from agent import pickspool_daily
