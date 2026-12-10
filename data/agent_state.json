@@ -1,9 +1,10 @@
 {
-  "generated_at": "2026-12-10T16:44:19+00:00",
+  "generated_at": "2026-12-10T16:51:10+00:00",
   "counts": {
     "jobs": 244,
     "applied_today": 0,
     "messages_today": 0,
+    "avg_score": 59.385245901639344,
     "picks_image_today": 3,
     "picks_text_today": 31
   },
