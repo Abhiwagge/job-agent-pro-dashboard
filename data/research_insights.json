@@ -1,0 +1,41 @@
+{
+  "coverage": [
+    {"Vocabulary": "Claimable skills", "Skill names": 43, "Mentions": 1126, "Share of attention": "69.1%"},
+    {"Vocabulary": "Unclaimed market words", "Skill names": 65, "Mentions": 406, "Share of attention": "24.9%"},
+    {"Vocabulary": "Data Analysis + Business Intelligence", "Skill names": 2, "Mentions": 83, "Share of attention": "5.1%"},
+    {"Vocabulary": "Blocked (cannot be claimed)", "Skill names": 4, "Mentions": 15, "Share of attention": "0.9%"}
+  ],
+  "archetypes": [
+    {"Role archetype": "MIS Executive", "Postings": 109, "Share": "44.7%", "Titles saying the role": "yes"},
+    {"Role archetype": "Data Analyst", "Postings": 56, "Share": "23.0%", "Titles saying the role": "yes"},
+    {"Role archetype": "Analytics Engineer", "Postings": 45, "Share": "18.4%", "Titles saying the role": "no - these are ETL and pipeline roles"},
+    {"Role archetype": "Business Analyst", "Postings": 28, "Share": "11.5%", "Titles saying the role": "yes"},
+    {"Role archetype": "Generative AI", "Postings": 6, "Share": "2.5%", "Titles saying the role": "yes"}
+  ],
+  "match_ceiling": [
+    {"Role archetype": "MIS Executive", "Median match ceiling": "80.0%", "Query reach": "34.4%", "Query precision": "69.0%"},
+    {"Role archetype": "Business Analyst", "Median match ceiling": "75.0%", "Query reach": "19.7%", "Query precision": "20.8%"},
+    {"Role archetype": "Data Analyst", "Median match ceiling": "64.6%", "Query reach": "32.8%", "Query precision": "45.0%"},
+    {"Role archetype": "Analytics Engineer", "Median match ceiling": "61.5%", "Query reach": "13.9%", "Query precision": "58.8%"},
+    {"Role archetype": "Generative AI", "Median match ceiling": "53.6%", "Query reach": "29.5%", "Query precision": "8.3%"}
+  ],
+  "lever": [
+    {"Keyword added honestly": "Data Analysis", "Data Analyst": "+4.86 pts", "MIS Executive": "+5.14 pts", "Generative AI": "+4.76 pts", "Analytics Engineer": "+1.80 pts"},
+    {"Keyword that is a trap": "Java", "Data Analyst": "+4.20 pts", "MIS Executive": "-", "Generative AI": "-", "Analytics Engineer": "-"},
+    {"Keyword that is a trap": "Machine Learning", "Data Analyst": "-", "MIS Executive": "-", "Generative AI": "+11.03 pts", "Analytics Engineer": "-"}
+  ],
+  "corpus_vs_studies": [
+    {"Skill": "Excel", "In this corpus": "37.7%", "Published studies": "72.4% - 81%"},
+    {"Skill": "SQL", "In this corpus": "29.9%", "Published studies": "53.8% - 60%"},
+    {"Skill": "Power BI", "In this corpus": "11.9%", "Published studies": "36.2% - 43%"},
+    {"Skill": "Tableau", "In this corpus": "9.4%", "Published studies": "27.8%"},
+    {"Skill": "Statistics", "In this corpus": "16.8%", "Published studies": "38.3%"},
+    {"Skill": "Reporting", "In this corpus": "56.6%", "Published studies": "over-reported"}
+  ],
+  "notes": [
+    "244 postings, 1,630 keyword mentions, 114 distinct skill names.",
+    "43 of the 49 claimable skills appear in the corpus. Absent: Batch Processing, CSV, ETL, GitHub, Jupyter, Parquet.",
+    "The honest vocabulary already reaches 69.1% of the corpus's keyword attention, so the lever is reach in the fields recruiters search, not more keywords.",
+    "Naukri's Resdex searches the profile, summary, organisation, designation and institute fields. The uploaded PDF is not searched, and there is no synonym expansion - AWS and Amazon Web Services are different words."
+  ]
+}
