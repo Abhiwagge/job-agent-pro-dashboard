@@ -145,7 +145,7 @@ with tab_jobs:
                                "discovered_at") if c in view.columns]
         st.dataframe(
             view[columns],
-            use_container_width=True,
+            width="stretch",
             hide_index=True,
             column_config={
                 "score": st.column_config.ProgressColumn(
@@ -173,7 +173,7 @@ with tab_targets:
         ceiling = int(targets.get(ceiling_key, 0) or 0)
         rows.append({"Target": label, "Done today": done, "Ceiling": ceiling,
                      "Used": f"{(done / ceiling * 100):.0f}%" if ceiling else "-"})
-    st.dataframe(pd.DataFrame(rows), use_container_width=True, hide_index=True)
+    st.dataframe(pd.DataFrame(rows), width="stretch", hide_index=True)
 
     left, right = st.columns(2)
     with left:
@@ -183,7 +183,7 @@ with tab_targets:
         if mnc:
             st.dataframe(
                 pd.DataFrame(mnc)[["name", "roles", "locations"]],
-                use_container_width=True, hide_index=True)
+                width="stretch", hide_index=True)
     with right:
         st.subheader("Shared browsers")
         st.metric("Cap", targets.get("max_shared_browsers", 4),
@@ -208,25 +208,25 @@ with tab_market:
     coverage = insights.get("coverage")
     if coverage:
         st.markdown("**Where the candidate's honest vocabulary reaches**")
-        st.dataframe(pd.DataFrame(coverage), use_container_width=True,
+        st.dataframe(pd.DataFrame(coverage), width="stretch",
                      hide_index=True)
 
     archetypes = insights.get("archetypes")
     if archetypes:
         st.markdown("**The five role archetypes in the corpus**")
-        st.dataframe(pd.DataFrame(archetypes), use_container_width=True,
+        st.dataframe(pd.DataFrame(archetypes), width="stretch",
                      hide_index=True)
 
     ceiling = insights.get("match_ceiling")
     if ceiling:
         st.markdown("**The match ceiling of each role, with honest skills**")
-        st.dataframe(pd.DataFrame(ceiling), use_container_width=True,
+        st.dataframe(pd.DataFrame(ceiling), width="stretch",
                      hide_index=True)
 
     lever = insights.get("lever")
     if lever:
         st.markdown("**The lever: one honest keyword, measured**")
-        st.dataframe(pd.DataFrame(lever), use_container_width=True,
+        st.dataframe(pd.DataFrame(lever), width="stretch",
                      hide_index=True)
         st.info(
             "Adding `Data Analysis` - the candidate's own role function - is "
@@ -238,7 +238,7 @@ with tab_market:
     corpus = insights.get("corpus_vs_studies")
     if corpus:
         st.markdown("**The corpus under-reports the hard skills**")
-        st.dataframe(pd.DataFrame(corpus), use_container_width=True,
+        st.dataframe(pd.DataFrame(corpus), width="stretch",
                      hide_index=True)
 
 # ----------------------------------------------------------------- about
