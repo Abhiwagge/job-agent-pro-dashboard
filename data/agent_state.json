@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-10T16:51:10+00:00",
+  "generated_at": "2026-12-11T05:38:28+00:00",
   "counts": {
-    "jobs": 244,
+    "jobs": 246,
     "applied_today": 0,
-    "messages_today": 0,
-    "avg_score": 59.385245901639344,
-    "picks_image_today": 3,
-    "picks_text_today": 31
+    "messages_today": 1,
+    "avg_score": 59.46341463414634,
+    "picks_image_today": 0,
+    "picks_text_today": 0
   },
   "targets": {
     "daily_job_target": 50,
@@ -20,7 +20,7 @@
   "jobs_by_status": {},
   "jobs_by_archetype": {
     "mis": 110,
-    "data_analyst": 57,
+    "data_analyst": 59,
     "business_analyst": 29,
     "analytics_engineer": 47,
     "gen_ai": 1
@@ -1146,6 +1146,18 @@
       "url": "https://www.naukri.com/job-listings-market-risk-analyst-citco-hyderabad-0-to-2-years-261126506630"
     },
     {
+      "title": "Data Analyst - REMOTE role",
+      "company": "Optimas Robotics",
+      "platform": "career:takeofftalent",
+      "score": 73,
+      "status": "tailored",
+      "location": "New Delhi, Delhi, India",
+      "salary": "Full-time · Remote",
+      "archetype": "data_analyst",
+      "discovered_at": "2026-12-11 05:09:14",
+      "url": "https://www.takeofftalent.com/2026/12/optimas-robotics-is-hiring-for-fresher.html"
+    },
+    {
       "title": "Product Analyst",
       "company": "Blackbuck",
       "platform": "naukri",
@@ -1576,6 +1588,18 @@
       "archetype": "mis",
       "discovered_at": "2026-12-01 19:21:11",
       "url": "https://www.naukri.com/job-listings-accountant-trainee-msr-cosmos-hyderabad-0-to-1-years-011226031822"
+    },
+    {
+      "title": "Data Analyst",
+      "company": "Paisabazaar",
+      "platform": "career:takeofftalent",
+      "score": 65,
+      "status": "tailored",
+      "location": "Gurugram, Haryana, India",
+      "salary": "Full-time · On-site",
+      "archetype": "data_analyst",
+      "discovered_at": "2026-12-11 05:09:40",
+      "url": "https://www.takeofftalent.com/2026/12/paisabazaar-is-hiring-for-fresher-entry.html"
     },
     {
       "title": "Junior Analyst",
